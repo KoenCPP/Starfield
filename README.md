@@ -1,6 +1,5 @@
 # Starfield
 
-A 3-D starfield that flies through the Windows console in 24-bit colour.
-One C++20 source file, no external libraries.
+3-D starfield in the Windows console, 24-bit colour, one C++20 file.
 
-Arrow keys turn, Space accelerates, Enter or Esc quits.
+Arrow keys turn, Space accelerates, Esc quits.
